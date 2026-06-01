@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="A modern, responsive JavaScript calculator with addition, subtraction, multiplication, and division." />
+  <title>JS Calculator</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <main class="container" role="main">
+    <div class="calculator-card" aria-label="Calculator">
+
+      <!-- ── Header ── -->
+      <header class="calc-header">
+        <div class="calc-icon">⚡</div>
+        <h1 class="calc-title">Calculator</h1>
+        <p class="calc-subtitle">Perform arithmetic with style</p>
+      </header>
+
+      <!-- ── Input Section ── -->
+      <section class="inputs-section" aria-label="Number inputs">
+        <div class="input-group">
+          <label for="num1" class="input-label">First Number</label>
+          <div class="input-wrapper">
+            <span class="input-icon">#</span>
+            <input type="number" id="num1" class="number-input" placeholder="Enter first number"
+              aria-label="First number" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="input-separator">
+          <div class="separator-line"></div>
+          <span class="separator-text">and</span>
+          <div class="separator-line"></div>
+        </div>
+
+        <div class="input-group">
+          <label for="num2" class="input-label">Second Number</label>
+          <div class="input-wrapper">
+            <span class="input-icon">#</span>
+            <input type="number" id="num2" class="number-input" placeholder="Enter second number"
+              aria-label="Second number" autocomplete="off" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Operation Buttons ── -->
+      <section class="operations-section" aria-label="Operation buttons">
+        <p class="operations-label">Choose an operation</p>
+        <div class="buttons-grid">
+          <button id="btn-add" class="op-btn btn-add" data-operation="add" aria-label="Add" title="Addition">
+            <span class="btn-symbol">+</span>
+            <span class="btn-text">Add</span>
+          </button>
+
+          <button id="btn-subtract" class="op-btn btn-subtract" data-operation="subtract" aria-label="Subtract"
+            title="Subtraction">
+            <span class="btn-symbol">−</span>
+            <span class="btn-text">Subtract</span>
+          </button>
+
+          <button id="btn-multiply" class="op-btn btn-multiply" data-operation="multiply" aria-label="Multiply"
+            title="Multiplication">
+            <span class="btn-symbol">×</span>
+            <span class="btn-text">Multiply</span>
+          </button>
+
+          <button id="btn-divide" class="op-btn btn-divide" data-operation="divide" aria-label="Divide"
+            title="Division">
+            <span class="btn-symbol">÷</span>
+            <span class="btn-text">Divide</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ── Result Display ── -->
+      <section class="result-section" aria-label="Result display" aria-live="polite">
+        <div class="result-card" id="result-card">
+          <div class="result-header">
+            <span class="result-label">Result</span>
+            <div class="result-badge" id="result-badge">—</div>
+          </div>
+          <div class="result-value" id="result-value">
+            Enter numbers and select an operation
+          </div>
+          <div class="result-expression" id="result-expression"></div>
+        </div>
+      </section>
+
+      <!-- ── Clear Button ── -->
+      <button id="btn-clear" class="clear-btn" aria-label="Clear all inputs and result">
+        <span class="clear-icon">↺</span>
+        Clear All
+      </button>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
